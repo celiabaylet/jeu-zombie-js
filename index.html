@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombies JS</title>
+
+    <style>
+        .zombie {
+            text-align: center; /* Centre le texte et la barre */
+            margin-top: 20px;
+        }
+        .zombie img {
+            width: 300px;   /* Largeur souhaitée */
+            height: auto;   /* Garde les proportions */
+        }
+        .health-bar {
+            width: 150px;
+            height: 20px;
+            background-color: #ccc;
+            border: 1px solid #000;
+            position: relative;
+            margin: 10px auto; /* Centre le bloc horizontalement */
+            border-radius: 5px;
+            overflow: hidden;  /* Évite que le remplissage dépasse */
+        }
+        .health-fill {
+            height: 100%;
+            background-color: green;
+            width: 0;
+            transition: width 0.3s ease;
+        }
+        body {
+            background-image: url("bg.png"); /* chemin vers ton image */
+            background-size: cover;        /* L’image couvre tout l’écran */
+            background-repeat: no-repeat;  /* Pas de répétition */
+            background-attachment: fixed;  /* Fixe l’image lors du scroll */
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: white; /* Texte en blanc pour bien contraster */
+            text-align: center;
+        }
+    </style>
+    
+</head>
+<body>
+    <h1>JeuZombie</h1>
+
+        <!-- Infos joueur -->
+        <div id="player-info"></div>
+
+        <!-- Zombie affiché aléatoirement -->
+        <div id="zombie-container" class="zombie"></div>
+        
+
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
